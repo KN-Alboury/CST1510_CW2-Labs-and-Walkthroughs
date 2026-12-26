@@ -1,0 +1,2 @@
+alice,$2b$12$Bbk184IHwiy8vAcSlFcFfeBjNVjqiIF6hdqyUyLzZIiHY/xKdv.bm
+alboury,$2b$12$bGVtnjtA6SPg4lcGlD16ieR8mWo/F0lQYiz0DP.oIZVgvSgCsOGOC
